@@ -1,10 +1,8 @@
 <div align="center">
 
-# PaperContract
+### (AAAI27) PaperContract: Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State
 
-### Coordinated Paper-to-Video Generation and Localized Revision via a Persistent State
-
-**Jingqi Wu**, Zheng Li, Xiang Li, Ming-Ming Cheng, Shikun Feng, Shiqi Yu, Qinghe Huang
+**[Jingqi Wu](https://github.com/BeJane)**, [Zheng Li](https://zhengli97.github.io/), [Xiang Li](https://scholar.google.com/citations?user=oamjJdYAAAAJ), [Ming-Ming Cheng](https://mmcheng.net/), [Shikun Feng](https://fengshikun.github.io/), [Shiqi Yu](https://faculty.sustech.edu.cn/?tagid=yusq&iscss=1&snapid=1&orderby=date&go=2&lang=en), Qinghe Huang
 
 **Repository created by Jingqi Wu**
 
