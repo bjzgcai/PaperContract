@@ -1,0 +1,30 @@
+{
+  "version": 2,
+  "learning_rate": 0.08,
+  "opposite_rate": 0.08,
+  "max_abs_weight": 3.0,
+  "refine": {
+    "bias": -2.3891279999999835,
+    "recoverability": -3.0,
+    "content_strength": -3.0,
+    "style_strength": -3.0,
+    "content_gap": -0.2537580000000001,
+    "style_gap": -3.0,
+    "layout_gap": -3.0,
+    "text_gap": -0.34389600000000003,
+    "readability_gap": -2.1438639999999904,
+    "template_gap": -3.0
+  },
+  "regenerate": {
+    "bias": -2.38653599999999,
+    "recoverability": -2.99655,
+    "content_strength": -2.9939999999999998,
+    "style_strength": -2.99655,
+    "content_gap": -0.2801180000000001,
+    "style_gap": -2.9974499999999997,
+    "layout_gap": -2.997,
+    "text_gap": -0.32749600000000023,
+    "readability_gap": -2.145263999999993,
+    "template_gap": -2.9964000000000004
+  }
+}

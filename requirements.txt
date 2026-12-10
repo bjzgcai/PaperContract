@@ -1,0 +1,27 @@
+# Python 3.10 or 3.11. Install a CUDA-compatible torch/torchvision build first.
+# The original project did not provide a complete lockfile.
+numpy==1.26.0
+torch
+torchvision
+openai
+requests
+Pillow==10.3.0
+opencv-python
+moviepy==1.0.3
+soundfile
+scipy
+PyYAML
+f5-tts==1.1.6
+whisperx
+transformers
+huggingface-hub
+accelerate
+ui-tars==0.1.4
+PyMuPDF
+pdf2image
+docling
+google-genai
+img2pdf
+rapidfuzz==3.14.3
+cairosvg
+python-pptx

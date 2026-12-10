@@ -1,0 +1,40 @@
+{
+  "source": "wjq_Paper2Video_docker",
+  "entry_points": [
+    "run.sh",
+    "t3_revise.sh"
+  ],
+  "retained_sources": [
+    "video_gen.py",
+    "revise_script_and_regen.py",
+    "prompt.py",
+    "slide_gen_genai.py",
+    "innovative_tts_gen.py",
+    "src/banana_util.py",
+    "src/cursor_gen.py",
+    "src/cursor_render.py",
+    "src/draw_ppt.py",
+    "src/pdf2md.py",
+    "src/pip_render.py",
+    "src/save_code.py",
+    "src/script_gen_wjq.py",
+    "src/subtitle_render.py",
+    "src/talking_gen.py",
+    "src/1_merge_light.bash",
+    "src/prompts/script_new2.txt",
+    "src/cursor_image/red.png",
+    "assets/tts_pronunciation_lexicon.json",
+    "templates/2/template.pdf",
+    "templates/2/title_template.pdf"
+  ],
+  "excluded": [
+    "alternate and dataset-specific launchers",
+    "legacy pipelines and unused generators",
+    "evaluation scripts outside the two entry-point dependency closures",
+    "cached bytecode, environments, logs, temporary media and generated outputs",
+    "model weights and checkpoints",
+    "logo collection (optional user assets)",
+    "accumulated per-paper template style history"
+  ],
+  "third_party": "ditto-talkinghead offline runtime and LICENSE"
+}
