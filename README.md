@@ -10,8 +10,6 @@
 
 [**Paper**](assets/PaperContract.pdf) · [**Overview**](#overview) · [**Quick Start**](#quick-start) · [**Citation**](#citation) · [**Acknowledgments**](#acknowledgments)
 
-**English** | [简体中文](README.zh-CN.md)
-
 </div>
 
 <p align="center">
@@ -170,7 +168,6 @@ The expected layout is `DATA_ROOT/<paper_item>/<SOURCE_VARIANT>/`. `REVISION_MOD
 ```text
 PaperContract/
 ├── README.md                      # English project documentation
-├── README.zh-CN.md                # Chinese documentation
 ├── run.sh                         # Generation entry point
 ├── t3_revise.sh                    # Revision entry point
 ├── video_gen.py                   # Multimodal pipeline
