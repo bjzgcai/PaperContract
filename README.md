@@ -209,6 +209,6 @@ If you use PaperContract in your research, please cite the accompanying paper:
 
 ## Acknowledgments
 
-This repository builds on [**Paper2Video**](https://github.com/showlab/Paper2Video). We thank **Show Lab and the Paper2Video authors** for making their code publicly available.
+We thank **Show Lab and the authors of [Paper2Video](https://github.com/showlab/Paper2Video)** for their open-source contributions.
 
 We also thank the authors of [Ditto](https://github.com/antgroup/ditto-talkinghead), F5-TTS, WhisperX, UI-TARS, and Docling for their open-source contributions. The bundled Ditto code retains its [upstream license](ditto-talkinghead/LICENSE).
