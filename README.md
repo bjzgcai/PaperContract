@@ -6,7 +6,7 @@
 
 **Repository created by Jingqi Wu**
 
-[**Paper**](assets/PaperContract.pdf) · [**Overview**](#overview) · [**Quick Start**](#quick-start) · [**Citation**](#citation) · [**Acknowledgments**](#acknowledgments)
+[**Paper**](http://arxiv.org/abs/2612.30112) · [**Overview**](#overview) · [**Quick Start**](#quick-start) · [**Citation**](#citation) · [**Acknowledgments**](#acknowledgments)
 
 </div>
 
